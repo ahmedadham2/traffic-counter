@@ -1,0 +1,12 @@
+{
+  "frames": 900,
+  "counts": {
+    "down": 29,
+    "up": 33
+  },
+  "processing_fps": 41.8,
+  "ground_truth": {
+    "down": 29,
+    "up": 36
+  }
+}

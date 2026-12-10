@@ -1,0 +1,68 @@
+{
+  "runs": [
+    {
+      "seed": 1,
+      "truth": {
+        "down": 21,
+        "up": 19
+      },
+      "counted": {
+        "down": 21,
+        "up": 19
+      },
+      "abs_error": 0
+    },
+    {
+      "seed": 2,
+      "truth": {
+        "down": 20,
+        "up": 20
+      },
+      "counted": {
+        "down": 19,
+        "up": 20
+      },
+      "abs_error": 1
+    },
+    {
+      "seed": 3,
+      "truth": {
+        "down": 18,
+        "up": 19
+      },
+      "counted": {
+        "down": 18,
+        "up": 18
+      },
+      "abs_error": 1
+    },
+    {
+      "seed": 4,
+      "truth": {
+        "down": 28,
+        "up": 18
+      },
+      "counted": {
+        "down": 28,
+        "up": 18
+      },
+      "abs_error": 0
+    },
+    {
+      "seed": 5,
+      "truth": {
+        "down": 20,
+        "up": 19
+      },
+      "counted": {
+        "down": 20,
+        "up": 18
+      },
+      "abs_error": 1
+    }
+  ],
+  "total_truth": 202,
+  "total_counted": 199,
+  "total_abs_error": 3,
+  "count_accuracy_pct": 98.5
+}
